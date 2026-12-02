@@ -1,5 +1,7 @@
 {
   "expo": {
+    "scheme": "rentease",
+    "plugins": ["expo-router"],
     "name": "RentEase",
     "slug": "rentease",
     "version": "1.0.0",
