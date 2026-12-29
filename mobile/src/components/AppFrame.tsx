@@ -3,11 +3,11 @@ import { Platform, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors } from '../data';
 
-export function AppFrame({ children }: { children: React.ReactNode }) {
+export function AppFrame({ children, backgroundColor = colors.bg }: { children: React.ReactNode; backgroundColor?: string }) {
   return (
     <View style={styles.viewport}>
-      <View style={[styles.screen, Platform.OS === 'web' && styles.webScreen]}>
-        <SafeAreaView style={styles.safeArea}>
+      <View style={[styles.screen, { backgroundColor }, Platform.OS === 'web' && styles.webScreen]}>
+        <SafeAreaView style={[styles.safeArea, { backgroundColor }]}>
           {children}
         </SafeAreaView>
       </View>
